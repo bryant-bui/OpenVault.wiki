@@ -2,8 +2,6 @@
 
 OpenVault needs a small server to sync your vault between devices. You run it yourself on Cloudflare Workers — free-tier friendly, and your data never touches anyone else's computers.
 
-> **Coming soon:** a one-click **Deploy to Cloudflare** button that will create the Worker, database and storage for you. It is not ready yet — for now, follow the steps below (about 10 minutes, no coding, just copy-paste commands).
-
 ## What you need
 
 - A **Cloudflare account** (free tier covers Workers + D1; R2's free 10 GB requires a payment method on file).
