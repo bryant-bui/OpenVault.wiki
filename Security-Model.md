@@ -39,6 +39,6 @@ Even though the server cannot read your vault, it still defends itself:
 
 If you find a security problem, please report it **privately** — do not open a public issue:
 
-- Use [private vulnerability reporting](https://github.com/bryant-bui/OpenVault/security/advisories/new) on GitHub, or
+- Use [private vulnerability reporting](https://github.com/bryant-bui/OpenVault/security/advisories/new) on GitHub.
 
 Include a description, steps to reproduce, the affected component, and your assessment of the impact if any. Reports in English or Vietnamese are both welcome. We will acknowledge your report, keep you updated while a fix is prepared, and ask that you do not disclose the issue publicly until a fix is released (coordinated disclosure). See [SECURITY.md](https://github.com/bryant-bui/OpenVault/blob/main/SECURITY.md).
